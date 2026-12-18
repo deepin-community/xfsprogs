@@ -1,1 +1,3 @@
 mkfs-Correct-filesize-declaration.patch
+xfs_scrub_fail-reduce-security-lockdowns.patch
+reduce-security-lockdowns-to-avoid-postfix-problems.patch
